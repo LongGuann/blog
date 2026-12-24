@@ -1,4 +1,4 @@
-module github.com/LongGuann/LongGuann.github.io
+module github.com/LongGuann/blog
 
 go 1.26.0
 

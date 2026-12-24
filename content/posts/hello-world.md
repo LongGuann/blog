@@ -38,4 +38,4 @@ $$
 
 ## 同步与发布
 
-编辑完成后，执行一键同步脚本即可完成测试、构建校验并推送到 `LongGuann/LongGuann.github.io`，GitHub Actions 会自动构建并部署到线上站点。
+编辑完成后，执行一键同步脚本即可完成测试、构建校验并推送到 `LongGuann/blog`，GitHub Actions 会自动构建并部署到线上站点。

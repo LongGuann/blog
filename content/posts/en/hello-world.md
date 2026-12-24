@@ -24,4 +24,4 @@ The local preview service watches `content/`, `templates/`, `static/`, and `site
 
 ## Publishing
 
-Run `./scripts/sync.sh "Your commit message"` to validate the build and push to `LongGuann/LongGuann.github.io`, triggering automatic deployment to GitHub Pages.
+Run `./scripts/sync.sh "Your commit message"` to validate the build and push to `LongGuann/blog`, triggering automatic deployment to GitHub Pages.

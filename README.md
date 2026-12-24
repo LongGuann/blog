@@ -3,6 +3,7 @@
 基于 Go 静态博客引擎（参考 [mizorewww/blog](https://github.com/mizorewww/blog)）搭建的个人博客系统，部署于 GitHub Pages：
 
 - 在线地址：<https://blog.longuan.top>
+- GitHub 仓库：<https://github.com/LongGuann/blog>（GitHub Pages 项目站点）
 - 本地实时预览：<http://localhost:8080>（已配置 `systemd --user` 开机自启与自动热重建）
 
 ## 特性
